@@ -194,6 +194,8 @@ DNN superiority is attributed to hierarchical representation learning and implic
 
 ## 7. How to Cite
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 Aryan, R. (2026). Chronic kidney disease stage identification in HIV infected patients using supervised machine learning: A review. *International Journal of Versatile Research and Analysis, 4*(4), 717–725. Paper IJVRA2604095.
 
 Primary experimental source reviewed:

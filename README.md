@@ -1,6 +1,6 @@
 # Chronic Kidney Disease Stage Identification in HIV-Infected Patients Using Supervised Machine Learning: A Review
 
-**Author:** Er. Rishabh Aryan  
+**Author:** Rishabh Aryan  
 **Affiliation:** M.Tech (Artificial Intelligence and Data Science), Department of Computer Science and Engineering, Indian Institute of Information Technology, Bhagalpur (Bihar)  
 **Email:** rishabh.250201011@iiitbh.ac.in  
 
